@@ -1,59 +1,44 @@
-# NutrigainApp
+NutriGain-APP
+FrontEnd desarrollado por Santiago Gordillo
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.11.
+NutriGain es una aplicación web frontend desarrollada en Angular que permite a los usuarios gestionar planes nutricionales de manera personalizada, seleccionando comidas según su tipo (desayuno, almuerzo, cena, snack) y revisando sus detalles antes de agregarlas a su plan.
 
-## Development server
+Tecnologías utilizadas
+Framework: Angular (versión 16+).
 
-To start a local development server, run:
+Lenguajes:
+TypeScript (lógica de componentes y servicios).
 
-```bash
-ng serve
-```
+HTML5 (estructura de vistas).
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+CSS3 (estilos base).
 
-## Code scaffolding
+Gestor de paquetes: npm.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+Control de versiones: Git + GitHub.
 
-```bash
-ng generate component component-name
-```
+Almacenamiento local: localStorage para persistencia de datos en el navegador.
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Funcionalidades:
+Selección de tipo de plan nutricional.
 
-```bash
-ng generate --help
-```
+Visualización de comidas agrupadas por tipo (desayuno, almuerzo, cena, snack).
 
-## Building
+Cada comida incluye imagen, nombre y botones para:
 
-To build the project run:
+Detalles → muestra información extendida de la comida.
 
-```bash
-ng build
-```
+Agregar → añade la comida al plan.
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+Eliminación de comidas del plan seleccionado.
 
-## Running unit tests
+Persistencia en localStorage (el plan se mantiene al recargar la página).
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+UI/UX
+Diseño modular y escalable con componentes Angular.
 
-```bash
-ng test
-```
+Interfaz limpia y dinámica.
 
-## Running end-to-end tests
+Navegación simple entre listas y detalle de comidas.
 
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Posibilidad de ampliar el catálogo de comidas fácilmente (agregar más objetos al MealService).
