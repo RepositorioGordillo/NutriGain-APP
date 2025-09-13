@@ -21,6 +21,10 @@ Control de versiones: Git + GitHub.
 
 Almacenamiento local: localStorage para persistencia de datos en el navegador.
 
+### Fake API (JSON Server)
+El proyecto está desplegado en **Vercel** para acceso inmediato
+Para simular el backend, se utiliza un archivo `db.json` que funciona como **API REST fake** gracias a [JSON Server](https://github.com/typicode/json-server).
+
 ### Funcionalidades:
 
 Selección de tipo de plan nutricional.
